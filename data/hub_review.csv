@@ -1,0 +1,17 @@
+row_id,Model,decision,reason
+2,Qwen4-35B-A3B,open,Developer checkpoint matches product and size or edition.
+53,Nemotron 3.5 Bolt E4B,open,Quantized weights only. Exclude when requiring full precision.
+184,Ling-2.6-flash,open,Developer checkpoint matches product and size or edition.
+442,MindLink-32B,open,Developer checkpoint matches product and size or edition.
+488,Kimi-VL,hold,Generic Kimi-VL omits revision and instruction variant.
+515,MiniCPM-4-8B,open,Developer checkpoint matches product and size or edition.
+782,LLaDA,hold,Generic LLaDA omits Base versus Instruct.
+837,InternLM3,open,Developer checkpoint matches product and size or edition.
+934,INTELLECT-1,open,Developer checkpoint matches product and size or edition.
+998,aiXcoder-7B Base,open,Developer checkpoint matches product and size or edition.
+1222,MiniCPM3.0,open,Developer checkpoint matches product and size or edition.
+1271,xGen-MM (BLIP-3),hold,xGen-MM paper encompasses multiple variants.
+1387,Index-1.9B,hold,Base versus chat variant unresolved.
+1673,Ovis2 16B,hold,Ovis2 date discrepancy of nearly one year and repository redirect.
+1674,Ovis2 34B,hold,Ovis2 date discrepancy of nearly one year and repository redirect.
+2053,YuLan-Chat-2 (13B),open,Developer checkpoint matches product and size or edition.

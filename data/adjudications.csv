@@ -1,0 +1,9 @@
+row_id,Model,action,paired_id,source,reason
+4,GLM-5.4,Conflict,,https://openrouter.ai/api/v1/models,Epoch API and closed-weight ECI versus an open flag on z-ai/glm-5.4. No exact zai-org/GLM-5.4 in the pinned Hub. Omit from both weight categories until resolved.
+221,Gemini 3.0 Flash-lite,Exclude,220,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/,Same date and publisher page as 220. Google names 3.1 Flash-Lite exclusively in this launch.
+279,Nova 2,Exclude,285,https://aws.amazon.com/about-aws/whats-new/2025/12/nova-2-foundation-models-amazon-bedrock/,Family umbrella spanning Lite and Pro. Do not infer a separate checkpoint or assign country to this blank-geography record.
+280,Nova 2 Pro (Preview),Exclude,285,https://aws.amazon.com/about-aws/whats-new/2025/12/nova-2-foundation-models-amazon-bedrock/,Same product and day as 285 with conflicting labels. Keep only the Bedrock service observation. Early access was restricted to Nova Forge customers. Also report a screen omitting this preview.
+458,Magistral Small 1.1,Exclude,460,https://huggingface.co/mistralai/Magistral-Small-2507,Identical model date organization and 24B size. Keep the record linked directly to Mistral's July checkpoint.
+2300,Operator,2025-01-23,,https://openai.com/index/introducing-operator/,The linked announcement is January 2025. Epoch recorded the same day in 2023.
+185,Qwen 3.6-27B,Exclude,182,https://qwen.ai/blog?id=qwen3.6-27b,Same publisher URL and normalized product as 182. One-day discrepancy. Keep the version with Alibaba geography and an official weight link.
+1440,MiniCPM-3-4B,Exclude,1222,https://github.com/OpenBMB/MiniCPM/blob/8f2016e2220fd2c97ac4063d7cf5579dedd69034/README.md,Both link to the identical openbmb/MiniCPM3-4B repository. June entry cites a general paper. The September entry is within one day of the September 5 release log.

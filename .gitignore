@@ -1,0 +1,16 @@
+/build/
+/.run.*/
+__pycache__/
+.DS_Store
+.Rhistory
+.venv/
+
+# Keep the manuscript and local rendering artifacts out of the replication package.
+/paper/
+*.pdf
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.synctex.gz

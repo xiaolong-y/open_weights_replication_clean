@@ -1,0 +1,243 @@
+publisher,publisher_country,child,created_at,year,parent,family,origin,pipeline,precedes_parent,first_roster_date
+aaditya,United States of America,aaditya/Llama3-OpenBioLLM-8B,2024-04-20,2024,meta-llama/Meta-Llama-3-8B,Llama,US,text-generation,0,2025-01-14
+aaditya,United States of America,aaditya/Llama3-OpenBioLLM-70B,2024-04-24,2024,meta-llama/Meta-Llama-3-70B-Instruct,Llama,US,text-generation,0,2025-01-14
+abacusai,United States of America,abacusai/Fewshot-Metamath-OrcaVicuna-Mistral,2024-01-08,2024,mistralai/Mistral-7B-v0.1,Mistral,France,text-generation,0,2024-07-03
+abacusai,United States of America,abacusai/Fewshot-Metamath-OrcaVicuna-Mistral-10B,2024-01-24,2024,mistralai/Mistral-7B-v0.1,Mistral,France,,0,2024-07-03
+abacusai,United States of America,abacusai/bigstral-12b-32k,2024-03-06,2024,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,text-generation,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-2-72B,2024-03-29,2024,Qwen/Qwen1.5-72B-Chat,Qwen,China,text-generation,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Agentic,2026-08-10,2026,moonshotai/Kimi-K3,Kimi,China,image-text-to-text,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Flash,2026-08-29,2026,deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek,China,text-generation,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Mini,2026-09-02,2026,Qwen/Qwen3.8-27B,Qwen,China,image-text-to-text,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Humanizer,2026-10-23,2026,google/gemma-4-12B,Gemma,US,text-generation,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Decisions,2026-10-26,2026,google/gemma-4-E4B-it,Gemma,US,any-to-any,0,2024-07-03
+abacusai,United States of America,abacusai/Gemma-4-12B-Uncensored,2026-11-14,2026,google/gemma-4-12B-it,Gemma,US,any-to-any,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Political-Uncensored,2026-11-16,2026,Qwen/Qwen3.8-27B,Qwen,China,image-text-to-text,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Uncensored,2026-11-18,2026,Qwen/Qwen3.8-27B,Qwen,China,image-text-to-text,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-AI-Text-Detector-E4B,2026-11-20,2026,google/gemma-4-E4B-it,Gemma,US,token-classification,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-AI-Text-Detector-35B-A3B,2026-11-21,2026,Qwen/Qwen3.6-35B-A3B,Qwen,China,token-classification,0,2024-07-03
+abacusai,United States of America,abacusai/Smaug-Humanizer-Dial,2026-11-25,2026,Qwen/Qwen3.5-9B,Qwen,China,text-generation,0,2024-07-03
+ai-forever,Russia,ai-forever/Pollux-4B-Judge,2026-04-12,2026,Qwen/Qwen3-4B,Qwen,China,text-generation,0,2023-04-24
+ai-forever,Russia,ai-forever/ZaryaOrthrus-1.7B,2026-09-22,2026,Qwen/Qwen3-1.7B,Qwen,China,,0,2023-04-24
+ai-forever,Russia,ai-forever/ZaryaOrthrus-0.6B,2026-09-22,2026,Qwen/Qwen3-0.6B,Qwen,China,,0,2023-04-24
+ai-forever,Russia,ai-forever/FRIDA-Embeddings-V2-2B,2026-11-27,2026,Qwen/Qwen3.5-2B,Qwen,China,visual-document-retrieval,0,2023-04-24
+ai-forever,Russia,ai-forever/FRIDA-Decisions-V2-1.8B,2026-11-27,2026,Qwen/Qwen3.5-2B,Qwen,China,zero-shot-classification,0,2023-04-24
+ai-forever,Russia,ai-forever/FRIDA-Decisions-V2-28B-A2.5B,2026-11-27,2026,Qwen/Qwen3.6-35B-A3B,Qwen,China,zero-shot-classification,0,2023-04-24
+aisingapore,Singapore,aisingapore/Llama-SEA-LION-v2-8B,2024-07-30,2024,meta-llama/Meta-Llama-3-8B-Instruct,Llama,US,text-generation,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v3-9B,2024-10-30,2024,google/gemma-2-9b,Gemma,US,text-generation,0,2023-12-01
+aisingapore,Singapore,aisingapore/Llama-SEA-LION-v3-8B,2024-12-11,2024,meta-llama/Llama-3.1-8B-Instruct,Llama,US,text-generation,0,2023-12-01
+aisingapore,Singapore,aisingapore/Llama-SEA-LION-v3-70B,2024-12-11,2024,meta-llama/Llama-3.1-70B-Instruct,Llama,US,text-generation,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v4-27B,2025-08-11,2025,google/gemma-3-27b-it,Gemma,US,,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v4-32B-IT,2025-10-16,2025,Qwen/Qwen3-32B,Qwen,China,text-generation,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v4-8B-VL,2025-11-21,2025,Qwen/Qwen3-VL-8B-Instruct,Qwen,China,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v4-4B-VL,2025-11-21,2025,Qwen/Qwen3-VL-4B-Instruct,Qwen,China,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-Guard-12B-2602,2025-12-04,2025,google/gemma-3-12b-it,Gemma,US,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v4-4B-VL,2026-02-05,2026,google/gemma-3-4b-it,Gemma,US,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v4-4B-VL-GGUF,2026-02-06,2026,google/gemma-3-4b-it,Gemma,US,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v4.5-27B-IT,2026-05-14,2026,Qwen/Qwen3.6-27B,Qwen,China,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v4.5-E2B-IT,2026-05-18,2026,google/gemma-4-E2B-it,Gemma,US,any-to-any,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-Guard-v2-31B,2026-10-11,2026,google/gemma-4-31B-it,Gemma,US,,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-Guard-v2-E2B,2026-10-14,2026,google/gemma-4-E2B-it,Gemma,US,,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-Guard-v2-E4B,2026-10-16,2026,google/gemma-4-E4B-it,Gemma,US,,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus,2026-11-07,2026,Qwen/Qwen3.5-397B-A17B,Qwen,China,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v5-27B,2026-11-09,2026,Qwen/Qwen3.8-27B,Qwen,China,image-text-to-text,0,2023-12-01
+aisingapore,Singapore,aisingapore/Gemma-SEA-LION-v5-E2B,2026-11-11,2026,google/gemma-4-E2B-it,Gemma,US,any-to-any,0,2023-12-01
+aisingapore,Singapore,aisingapore/Qwen-SEA-LION-v5-9B,2026-11-13,2026,Qwen/Qwen3.5-9B,Qwen,China,image-text-to-text,0,2023-12-01
+aleph-alpha,Germany,Aleph-Alpha/llama-3_1-8b-tfree-hat-base,2025-04-25,2025,meta-llama/Llama-3.1-8B,Llama,US,,0,2024-08-26
+apple,United States of America,apple/sage-ft-mixtral-8x7b,2025-03-12,2025,mistralai/Mixtral-8x7B-Instruct-v0.1,Mistral,France,text-generation,0,2024-05-02
+apple,United States of America,apple/DiffuCoder-7B-Base,2025-07-01,2025,Qwen/Qwen2.5-Coder-7B,Qwen,China,,0,2024-05-02
+apple,United States of America,apple/CLaRa-7B-Base,2025-12-02,2025,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,,0,2024-05-02
+apple,United States of America,apple/CLaRa-7B-Instruct,2025-12-02,2025,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,,0,2024-05-02
+apple,United States of America,apple/CLaRa-7B-E2E,2025-12-02,2025,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,,0,2024-05-02
+apple,United States of America,apple/SimpleSD-4B-instruct,2026-03-17,2026,Qwen/Qwen3-4B-Instruct-2507,Qwen,China,text-generation,0,2024-05-02
+apple,United States of America,apple/SimpleSD-4B-thinking,2026-03-17,2026,Qwen/Qwen3-4B-Thinking-2507,Qwen,China,text-generation,0,2024-05-02
+apple,United States of America,apple/SimpleSD-30B-instruct,2026-03-17,2026,Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen,China,text-generation,0,2024-05-02
+apple,United States of America,apple/CADD-Base-7B,2026-04-23,2026,Qwen/Qwen2.5-Coder-7B-Instruct,Qwen,China,text-generation,0,2024-05-02
+apple,United States of America,apple/LensVLM-9B,2026-09-21,2026,Qwen/Qwen3.5-9B,Qwen,China,image-text-to-text,0,2024-05-02
+apple,United States of America,apple/dStreamer,2026-11-19,2026,Qwen/Qwen3-4B,Qwen,China,,0,2024-05-02
+arcee-ai,United States of America,arcee-ai/gemma-7b-slerp,2024-02-27,2024,google/gemma-7b,Gemma,US,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/zilo-instruct-v2-sft-filtered,2024-05-24,2024,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/MyAlee-Qwen-Instruct-v2-16k-v1,2024-06-11,2024,Qwen/Qwen2-7B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/WitchLM-1.5B,2024-09-02,2024,Qwen/Qwen2-1.5B,Qwen,China,,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Llama-3.1-SuperNova-Lite,2024-09-10,2024,meta-llama/Llama-3.1-8B-Instruct,Llama,US,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/SuperNova-Medius,2024-10-02,2024,Qwen/Qwen2.5-14B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/raspberry-3B,2024-10-05,2024,Qwen/Qwen2.5-3B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Meraj-Mini,2024-10-06,2024,Qwen/Qwen2.5-7B-Instruct,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Virtuoso-Small,2024-12-01,2024,Qwen/Qwen2.5-14B,Qwen,China,,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Virtuoso-Medium-v2,2025-01-27,2025,Qwen/Qwen2.5-32B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Virtuoso-Small-v2,2025-01-30,2025,Qwen/Qwen2.5-14B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Arcee-Blitz,2025-02-07,2025,mistralai/Mistral-Small-24B-Instruct-2501,Mistral,France,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Arcee-Maestro-7B-Preview,2025-02-10,2025,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/arcee-blitz-caller-beta,2025-02-21,2025,mistralai/Mistral-Small-24B-Base-2501,Mistral,France,,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Homunculus,2025-06-02,2025,Qwen/Qwen3-235B-A22B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Virtuoso-Large,2025-06-09,2025,Qwen/Qwen2.5-72B,Qwen,China,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Caller,2025-06-09,2025,Qwen/Qwen2.5-32B,Qwen,China,,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/Arcee-SuperNova-v1,2025-06-10,2025,meta-llama/Llama-3.1-70B-Instruct,Llama,US,text-generation,0,2026-02-19
+arcee-ai,United States of America,arcee-ai/GLM-4-32B-Base-32K,2025-06-23,2025,zai-org/GLM-4-32B-Base-0414,GLM,China,text-generation,0,2026-02-19
+black-forest-labs,Germany,black-forest-labs/flux-3-image-klein-pup,2026-10-14,2026,Qwen/Qwen3.5-9B,Qwen,China,image-text-to-text,0,2026-09-22
+cerebras,United States of America,cerebras/Qwen3-Coder-REAP-25B-A3B,2025-10-20,2025,Qwen/Qwen3-Coder-30B-A3B-Instruct,Qwen,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.5-Air-REAP-82B-A12B,2025-10-20,2025,zai-org/GLM-4.5-Air,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.6-REAP-218B-A32B,2025-10-23,2025,zai-org/GLM-4.6-FP8,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.6-REAP-252B-A32B,2025-10-24,2025,zai-org/GLM-4.6,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.6-REAP-268B-A32B,2025-10-24,2025,zai-org/GLM-4.6,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/Qwen3-Coder-REAP-246B-A35B,2025-10-30,2025,Qwen/Qwen3-Coder-480B-A35B-Instruct,Qwen,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/Qwen3-Coder-REAP-363B-A35B,2025-10-30,2025,Qwen/Qwen3-Coder-480B-A35B-Instruct,Qwen,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/Kimi-Linear-REAP-35B-A3B-Instruct,2025-11-06,2025,moonshotai/Kimi-Linear-48B-A3B-Instruct,Kimi,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.7-REAP-268B-A32B,2026-01-10,2026,zai-org/GLM-4.7,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.7-REAP-218B-A32B,2026-01-10,2026,zai-org/GLM-4.7,GLM,China,text-generation,0,2023-04-06
+cerebras,United States of America,cerebras/GLM-4.7-Flash-REAP-23B-A3B,2026-01-23,2026,zai-org/GLM-4.7-Flash,GLM,China,text-generation,0,2023-04-06
+cognition-ai,United States of America,cognition-ai/Kevin-32B,2025-05-06,2025,Qwen/QwQ-32B,Qwen,China,,0,2025-05-06
+epfl-llm,Switzerland,epfl-llm/meditron-70b,2023-11-08,2023,meta-llama/Llama-2-70b,Llama,US,text-generation,0,2023-11-27
+epfl-llm,Switzerland,epfl-llm/meditron-7b,2023-11-08,2023,meta-llama/Llama-2-7b,Llama,US,text-generation,0,2023-11-27
+fdtn-ai,United States of America,fdtn-ai/Foundation-Sec-8B,2025-04-26,2025,meta-llama/Llama-3.1-8B,Llama,US,text-generation,0,2025-04-28
+foxconnai,Taiwan,FoxconnAI/Llama_3.1-FoxBrain-70B,2025-05-19,2025,meta-llama/Llama-3.1-70B-Instruct,Llama,US,,0,2025-03-10
+foxconnai,Taiwan,FoxconnAI/Llama_3.1-FoxBrain-70B-V1.2,2025-07-31,2025,meta-llama/Llama-3.1-70B-Instruct,Llama,US,,0,2025-03-10
+futurehouse,United States of America,futurehouse/ether0,2025-06-04,2025,mistralai/Mistral-Small-24B-Instruct-2501,Mistral,France,text-generation,0,2025-06-05
+ibm-granite,United States of America,ibm-granite/granitelib-rag-gpt-oss-r1.0,2026-02-12,2026,openai/gpt-oss-20b,GPT-OSS,US,,0,2024-05-31
+intelligent-internet,United Kingdom,Intelligent-Internet/II-Search-4B,2025-08-05,2025,Qwen/Qwen3-4B,Qwen,China,text-generation,0,2025-05-15
+kaist-ai,South Korea,kaist-ai/mistral-orpo-beta,2024-03-12,2024,mistralai/Mistral-7B-v0.1,Mistral,France,text-generation,0,2023-11-13
+kaist-ai,South Korea,kaist-ai/mistral-orpo-alpha,2024-03-12,2024,mistralai/Mistral-7B-v0.1,Mistral,France,text-generation,0,2023-11-13
+kaist-ai,South Korea,kaist-ai/mistral-orpo-capybara-7k,2024-03-23,2024,mistralai/Mistral-7B-v0.1,Mistral,France,text-generation,0,2023-11-13
+lightonai,France,lightonai/OriOn-Mistral,2026-02-07,2026,mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral,France,,0,2025-04-30
+lightonai,France,lightonai/OriOn-Qwen,2026-02-08,2026,Qwen/Qwen3-VL-32B-Instruct,Qwen,China,,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-FR,2026-03-23,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-EN,2026-03-30,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-FR-Pivot-EN,2026-04-04,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/OriOn-Qwen-SR1,2026-04-07,2026,Qwen/Qwen3-VL-32B-Instruct,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-DE,2026-04-10,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ZH,2026-04-10,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ES,2026-04-10,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-SW,2026-04-12,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-DE-Pivot-EN,2026-05-11,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ES-Pivot-EN,2026-05-11,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ZH-Pivot-EN,2026-05-11,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-SW-Pivot-EN,2026-05-11,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-SW-Swap,2026-05-26,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-FR-Swap,2026-05-26,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-DE-Swap,2026-05-26,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ES-Swap,2026-05-26,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/Qwen3-8B-ZH-Swap,2026-05-26,2026,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-PW-0.8B,2026-07-08,2026,Qwen/Qwen3.5-0.8B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-LW-0.8B,2026-07-08,2026,Qwen/Qwen3.5-0.8B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-PW-2B,2026-07-08,2026,Qwen/Qwen3.5-2B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-LW-2B,2026-07-08,2026,Qwen/Qwen3.5-2B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-PW-4B,2026-07-08,2026,Qwen/Qwen3.5-4B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/LightOn-rerank-LW-4B,2026-07-08,2026,Qwen/Qwen3.5-4B,Qwen,China,image-text-to-text,0,2025-04-30
+lightonai,France,lightonai/SASS-Qwen3-1.7B-Weighted-SFT-GREP,2026-09-21,2026,Qwen/Qwen3-1.7B,Qwen,China,text-generation,0,2025-04-30
+lightonai,France,lightonai/SASS-Qwen3-1.7B-Weighted-SFT-ColGREP,2026-09-21,2026,Qwen/Qwen3-1.7B,Qwen,China,text-generation,0,2025-04-30
+microsoft,United States of America,microsoft/MAI-DS-R1,2025-04-16,2025,deepseek-ai/DeepSeek-R1,DeepSeek,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/NextCoder-7B,2025-05-03,2025,Qwen/Qwen2.5-Coder-7B-Instruct,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/NextCoder-14B,2025-05-03,2025,Qwen/Qwen2.5-Coder-14B-Instruct,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/NextCoder-32B,2025-05-03,2025,Qwen/Qwen2.5-Coder-32B-Instruct,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/GUI-Actor-7B-Qwen2.5-VL,2025-06-01,2025,Qwen/Qwen2.5-VL-7B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/GUI-Actor-7B-Qwen2-VL,2025-06-01,2025,Qwen/Qwen2-VL-7B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/GUI-Actor-2B-Qwen2-VL,2025-06-01,2025,Qwen/Qwen2-VL-2B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/GUI-Actor-3B-Qwen2.5-VL,2025-06-01,2025,Qwen/Qwen2.5-VL-3B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/UserLM-8b,2025-09-30,2025,meta-llama/Llama-3.1-8B,Llama,US,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/VibeVoice-Realtime-0.5B,2025-12-04,2025,Qwen/Qwen2.5-0.5B,Qwen,China,text-to-speech,0,2023-06-26
+microsoft,United States of America,microsoft/FrogBoss-32B-2510,2026-01-05,2026,Qwen/Qwen3-32B,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/FrogMini-14B-2510,2026-01-09,2026,Qwen/Qwen3-14B,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/X-Reasoner-7B,2026-02-03,2026,Qwen/Qwen2.5-VL-7B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/UniRG-CXR,2026-03-19,2026,Qwen/Qwen3-VL-8B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/Fara1.5-9B,2026-05-12,2026,Qwen/Qwen3.5-9B,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/MagenticBrain,2026-05-12,2026,Qwen/Qwen3-14B,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/Fara1.5-4B,2026-07-17,2026,Qwen/Qwen3.5-4B,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/Fara1.5-27B,2026-07-17,2026,Qwen/Qwen3.5-27B,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/AesCode-8B,2026-09-29,2026,Qwen/Qwen3-VL-8B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/AesCode-32B,2026-09-29,2026,Qwen/Qwen3-VL-32B-Instruct,Qwen,China,image-text-to-text,0,2023-06-26
+microsoft,United States of America,microsoft/UserLM-2.0,2026-10-01,2026,meta-llama/Llama-3.1-8B-Instruct,Llama,US,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/UserRepGen-4B,2026-10-14,2026,Qwen/Qwen3.5-4B,Qwen,China,text-generation,0,2023-06-26
+microsoft,United States of America,microsoft/Sentiment-Analysis-7B,2026-10-17,2026,mistralai/Mistral-7B-Instruct-v0.2,Mistral,France,text-generation,0,2023-06-26
+nexusflow,United States of America,Nexusflow/Athene-RM-8B,2024-06-20,2024,meta-llama/Meta-Llama-3-8B-Instruct,Llama,US,text-classification,0,2024-07-19
+nexusflow,United States of America,Nexusflow/Athene-RM-70B,2024-06-25,2024,meta-llama/Meta-Llama-3-70B-Instruct,Llama,US,text-classification,0,2024-07-19
+nexusflow,United States of America,Nexusflow/Athene-70B,2024-07-19,2024,meta-llama/Meta-Llama-3-70B-Instruct,Llama,US,text-generation,0,2024-07-19
+nexusflow,United States of America,Nexusflow/Athene-V2-Chat,2024-11-12,2024,Qwen/Qwen2.5-72B-Instruct,Qwen,China,text-generation,0,2024-07-19
+nexusflow,United States of America,Nexusflow/Athene-V2-Agent,2024-11-12,2024,Qwen/Qwen2.5-72B-Instruct,Qwen,China,text-generation,0,2024-07-19
+nyu-visionx,United States of America,nyu-visionx/Cambrian-S-7B,2025-11-04,2025,Qwen/Qwen2.5-7B-Instruct,Qwen,China,image-to-text,0,2024-06-24
+nyu-visionx,United States of America,nyu-visionx/Cambrian-S-3B,2025-11-05,2025,Qwen/Qwen2.5-3B-Instruct,Qwen,China,image-to-text,0,2024-06-24
+nyu-visionx,United States of America,nyu-visionx/Cambrian-S-1.5B,2025-11-05,2025,Qwen/Qwen2.5-1.5B-Instruct,Qwen,China,image-to-text,0,2024-06-24
+nyu-visionx,United States of America,nyu-visionx/Cambrian-S-0.5B,2025-11-05,2025,Qwen/Qwen2.5-0.5B-Instruct,Qwen,China,image-to-text,0,2024-06-24
+openthaigpt,Thailand,openthaigpt/openthaigpt-thaillm-8b-instruct-v0.7.2-research-preview,2025-12-22,2025,Qwen/Qwen3-8B,Qwen,China,text-generation,0,2024-04-08
+paloalma,France,paloalma/Qwen-2.5-72B-Instruct-Pruned,2025-03-12,2025,Qwen/Qwen2.5-72B-Instruct,Qwen,China,text-generation,0,2024-04-01
+perplexity-ai,United States of America,perplexity-ai/browsesafe,2025-11-14,2025,Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen,China,text-generation,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-v1-27b,2026-10-01,2026,Qwen/Qwen3.8-27B,Qwen,China,text-classification,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-v1.1-27b,2026-10-05,2026,Qwen/Qwen3.8-27B,Qwen,China,text-classification,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-v1.2,2026-10-15,2026,Qwen/Qwen3.8-27B,Qwen,China,text-classification,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-flash-v1.2,2026-10-15,2026,Qwen/Qwen3.5-4B,Qwen,China,text-classification,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-flash-v1.3,2026-11-09,2026,Qwen/Qwen3.5-4B,Qwen,China,text-classification,0,2025-02-18
+perplexity-ai,United States of America,perplexity-ai/pplx-decider-v1.3,2026-11-09,2026,Qwen/Qwen3.8-27B,Qwen,China,text-classification,0,2025-02-18
+primeintellect,United States of America,PrimeIntellect/SYNTHETIC-1-SFT-7B,2025-02-19,2025,Qwen/Qwen2.5-7B-Instruct,Qwen,China,,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3-0.6B,2025-08-12,2025,Qwen/Qwen3-0.6B-Base,Qwen,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3-1.7B,2025-09-23,2025,Qwen/Qwen3-1.7B-Base,Qwen,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3-4B,2025-09-24,2025,Qwen/Qwen3-4B-Base,Qwen,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3-8B,2025-09-24,2025,Qwen/Qwen3-8B-Base,Qwen,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/INTELLECT-3,2025-11-26,2025,zai-org/GLM-4.5-Air-Base,GLM,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/INTELLECT-3.1,2026-01-20,2026,zai-org/GLM-4.5-Air-Base,GLM,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/DeepSeek-V4-Flash-0731-bf16,2026-09-14,2026,deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT,2026-10-04,2026,Qwen/Qwen3.5-0.8B,Qwen,China,image-text-to-text,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3-0.6B-untied,2026-10-05,2026,Qwen/Qwen3-0.6B-Base,Qwen,China,text-generation,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/Qwen3.5-4B-untied,2026-10-05,2026,Qwen/Qwen3.5-4B-Base,Qwen,China,image-text-to-text,0,2025-11-26
+primeintellect,United States of America,PrimeIntellect/DeepSeek-V4.1-Flash-bf16,2026-10-15,2026,deepseek-ai/DeepSeek-V4.1-Flash,DeepSeek,China,text-generation,0,2025-11-26
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-27B-mlx-2bit,2026-07-04,2026,Qwen/Qwen3.6-27B,Qwen,China,text-generation,0,2026-10-15
+prism-ml,United States of America,prism-ml/Bonsai-27B-mlx-1bit,2026-07-04,2026,Qwen/Qwen3.6-27B,Qwen,China,text-generation,0,2026-10-15
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-2-27B-mlx-2bit,2026-09-16,2026,Qwen/Qwen3.8-27B,Qwen,China,text-generation,0,2026-10-15
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-2-9B-mlx-2bit,2026-10-01,2026,Qwen/Qwen3.5-9B,Qwen,China,image-text-to-text,0,2026-10-15
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-2-4B-mlx-2bit,2026-10-01,2026,Qwen/Qwen3.5-4B,Qwen,China,image-text-to-text,0,2026-10-15
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-2-2B-mlx-2bit,2026-10-01,2026,Qwen/Qwen3.5-2B,Qwen,China,image-text-to-text,0,2026-10-15
+prism-ml,United States of America,prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit,2026-11-24,2026,Qwen/Qwen3.8-27B,Qwen,China,image-text-to-text,0,2026-10-15
+rinna,Japan,rinna/youri-7b,2023-10-30,2023,meta-llama/Llama-2-7b-hf,Llama,US,text-generation,0,2023-12-21
+rinna,Japan,rinna/nekomata-7b,2023-12-19,2023,Qwen/Qwen-7B,Qwen,China,text-generation,0,2023-12-21
+rinna,Japan,rinna/nekomata-14b,2023-12-19,2023,Qwen/Qwen-14B,Qwen,China,text-generation,0,2023-12-21
+rinna,Japan,rinna/llama-3-youko-8b,2024-05-01,2024,meta-llama/Meta-Llama-3-8B,Llama,US,text-generation,0,2023-12-21
+rinna,Japan,rinna/llama-3-youko-70b,2024-07-21,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-12-21
+rinna,Japan,rinna/gemma-2-baku-2b,2024-10-01,2024,google/gemma-2-2b,Gemma,US,text-generation,0,2023-12-21
+rinna,Japan,rinna/qwen2.5-bakeneko-32b,2025-02-10,2025,Qwen/Qwen2.5-32B,Qwen,China,text-generation,0,2023-12-21
+sail,Singapore,sail/Sailor-7B,2024-02-29,2024,Qwen/Qwen1.5-7B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor-4B,2024-02-29,2024,Qwen/Qwen1.5-4B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor-1.8B,2024-02-29,2024,Qwen/Qwen1.5-1.8B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor-0.5B,2024-02-29,2024,Qwen/Qwen1.5-0.5B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor-14B,2024-05-16,2024,Qwen/Qwen1.5-14B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-1B-Pre,2024-11-25,2024,Qwen/Qwen2.5-0.5B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-20B-Pre,2024-11-25,2024,Qwen/Qwen2.5-14B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-8B-Pre,2024-11-25,2024,Qwen/Qwen2.5-7B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-1B,2024-12-03,2024,Qwen/Qwen2.5-0.5B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-8B,2024-12-03,2024,Qwen/Qwen2.5-7B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Sailor2-20B,2024-12-03,2024,Qwen/Qwen2.5-14B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Qwen2.5-Math-7B-Oat-Zero,2025-03-17,2025,Qwen/Qwen2.5-Math-7B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/Qwen2.5-Math-1.5B-Oat-Zero,2025-03-17,2025,Qwen/Qwen2.5-Math-1.5B,Qwen,China,text-generation,0,2024-04-04
+sail,Singapore,sail/ActPRM,2025-04-04,2025,Qwen/Qwen2.5-Math-7B-Instruct,Qwen,China,,0,2024-04-04
+sail,Singapore,sail/ActPRM-X,2025-04-04,2025,Qwen/Qwen2.5-Math-PRM-7B,Qwen,China,,0,2024-04-04
+sambanovasystems,United States of America,sambanovasystems/QwQ-0.5B-SFT-Draft,2025-01-11,2025,Qwen/Qwen2.5-0.5B-Instruct,Qwen,China,text-generation,0,2024-04-08
+simplescaling,United States of America,simplescaling/step-conditional-control-old,2025-01-04,2025,Qwen/Qwen2.5-32B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/step-conditional-control,2025-01-20,2025,Qwen/Qwen2.5-32B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/token-conditional-control,2025-01-20,2025,Qwen/Qwen2.5-32B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/s1.1-32B,2025-02-08,2025,Qwen/Qwen2.5-32B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/s1.1-14B,2025-03-09,2025,Qwen/Qwen2.5-14B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/s1.1-7B,2025-03-09,2025,Qwen/Qwen2.5-7B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/s1.1-3B,2025-03-11,2025,Qwen/Qwen2.5-3B-Instruct,Qwen,China,text-generation,0,2025-01-14
+simplescaling,United States of America,simplescaling/s1.1-1.5B,2025-03-16,2025,Qwen/Qwen2.5-1.5B-Instruct,Qwen,China,text-generation,0,2025-01-14
+speakleash,Poland,speakleash/Bielik-One-4B-r1,2026-11-02,2026,Qwen/Qwen3.5-4B,Qwen,China,image-text-to-text,0,2024-08-28
+t-tech,Russia,t-tech/T-pro-it-2.0,2025-07-17,2025,Qwen/Qwen3-32B,Qwen,China,text-generation,0,2024-12-11
+t-tech,Russia,t-tech/T-pro-it-2.1,2025-12-16,2025,Qwen/Qwen3-32B,Qwen,China,text-generation,0,2024-12-11
+t-tech,Russia,t-tech/T-lite-it-2.1,2025-12-22,2025,Qwen/Qwen3-8B,Qwen,China,text-generation,0,2024-12-11
+t-tech,Russia,t-tech/T-Search,2026-07-13,2026,Qwen/Qwen3.6-35B-A3B,Qwen,China,text-generation,0,2024-12-11
+t-tech,Russia,t-tech/T-Decision-1-27B,2026-11-30,2026,Qwen/Qwen3.8-27B,Qwen,China,,0,2024-12-11
+t-tech,Russia,t-tech/T-Decision-1-9B,2026-11-30,2026,Qwen/Qwen3.5-9B,Qwen,China,,0,2024-12-11
+t-tech,Russia,t-tech/T-Decision-1-4B,2026-11-30,2026,Qwen/Qwen3.5-4B,Qwen,China,,0,2024-12-11
+t-tech,Russia,t-tech/T-Decision-1-2B,2026-11-30,2026,Qwen/Qwen3.5-2B,Qwen,China,,0,2024-12-11
+t-tech,Russia,t-tech/T-Decision-1-0.8B,2026-11-30,2026,Qwen/Qwen3.5-0.8B,Qwen,China,,0,2024-12-11
+trillionlabs,South Korea,trillionlabs/gWorld-8B,2026-01-28,2026,Qwen/Qwen3-VL-8B-Instruct,Qwen,China,image-text-to-text,0,2025-08-01
+trillionlabs,South Korea,trillionlabs/sim-scholar-qwen3-4b,2026-07-10,2026,Qwen/Qwen3-4B-Thinking-2507,Qwen,China,text-generation,0,2025-08-01
+trillionlabs,South Korea,trillionlabs/GravityOCR,2026-09-07,2026,zai-org/GLM-OCR,GLM,China,image-text-to-text,0,2025-08-01
+trillionlabs,South Korea,trillionlabs/Zoro,2026-09-18,2026,Qwen/Qwen3.5-4B,Qwen,China,,0,2025-08-01
+trillionlabs,South Korea,trillionlabs/Zoro-1,2026-10-15,2026,Qwen/Qwen3.5-4B,Qwen,China,,0,2025-08-01
+vandijklab,United States of America,vandijklab/C2S-Scale-Gemma-2-2B,2025-10-06,2025,google/gemma-2-2b,Gemma,US,text-generation,0,2025-10-11
+vandijklab,United States of America,vandijklab/C2S-Scale-Gemma-2-27B,2025-10-06,2025,google/gemma-2-27b,Gemma,US,text-generation,0,2025-10-11
+writer,United States of America,Writer/palmyra-mini,2025-09-05,2025,Qwen/Qwen2.5-1.5B,Qwen,China,text-generation,0,2023-03-01
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-70B-Instruct,2024-05-31,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-70B-Instruct-DPO,2024-06-01,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-70B-Instruct-128k,2024-06-03,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-8B-Instruct,2024-06-04,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-8B-Instruct-DPO,2024-06-04,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Llama-3-Taiwan-8B-Instruct-128k,2024-06-04,2024,meta-llama/Meta-Llama-3-70B,Llama,US,text-generation,0,2023-11-29
+yentinglin,Taiwan,yentinglin/Mistral-Small-24B-Instruct-2501-reasoning,2025-02-15,2025,mistralai/Mistral-Small-24B-Instruct-2501,Mistral,France,text-generation,0,2023-11-29
+zyphra,United States of America,Zyphra/ZR1-1.5B,2025-04-07,2025,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek,China,text-generation,0,2024-05-26

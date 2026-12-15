@@ -1,0 +1,8 @@
+child,revision,parent,reported_stage,continued_pretraining_tokens_b,teacher,judge,anchor,sha256
+rinna/youri-7b,507265585a74cc5730ce7961c22252057f5325f9,meta-llama/Llama-2-7b-hf,continued_pretraining,40,,,**40B** tokens,c967178f9a8c385d192dd9dff45c497bbbdd6b01606fd77f146aac0f069c07a2
+rinna/nekomata-7b,51aac119c45eaf386923e945e7bd4b6d1d816d2f,Qwen/Qwen-7B,continued_pretraining,30,,,**30B** tokens,1364aec3a883e2a1088e79cb9d109f1677ad5ed70adfbffced30cb411f110cc0
+rinna/llama-3-youko-8b,6af890bc6294b8f311e25a1462fcd38554d95b8e,meta-llama/Meta-Llama-3-8B,continued_pretraining,22,,,**22B** tokens,903480c84eb636ca888f0d0a8b27ae846204728a67e45fba1fa3cb797018ab80
+rinna/qwen2.5-bakeneko-32b,81523232d8f1d4da314f65413c11a8132d1dbf62,Qwen/Qwen2.5-32B,continued_pretraining,18,,,**18B** tokens,0e10820658b364582eca0dedf0d98d0d72e1c830b6d330952f3126e3966943b7
+aisingapore/Qwen-SEA-LION-v4-32B-IT,f1169f468d67c46c1019299e67b9a57268f11cc2,Qwen/Qwen3-32B,continued_pretraining+instruction_tuning+merging,100,,,100B tokens,04f245125bb8b238d45d66fe0e4f0f25feafdaedb1eee73d28b878a8b94ae222
+aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus,611a0cbea98da16e1b469b441351a5cd9537ea62,Qwen/Qwen3.5-397B-A17B,architecture_conversion+RL+on_policy_distillation,,Qwen/Qwen3.8-2.4T-A95B,deepseek-ai/DeepSeek-V4.1-Flash-1017,On-Policy Distillation,a660ae9e1c805290f36b9f4cd357e14bc22714f6608c6aa10309abc8d5b71611
+aisingapore/Gemma-SEA-LION-v5-E2B,ee54ae354344117786d1e8ae8dea03f2c3297fa3,google/gemma-4-E2B-it,RL+on_policy_distillation,,google/gemma-4-31B-it,deepseek-ai/DeepSeek-V4.1-Flash-1017,On-Policy Distillation,08bbf18dc333492dc9528cbc725c47c0b4498db0d34802086c26191bc5c9b605
